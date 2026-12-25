@@ -4,7 +4,7 @@ Game client and launcher updates
 <!-- evolvedpw:releases -->
 ## EvolvedPW RU x64
 
-**[Game 10 · Launcher v15](https://github.com/SkorP1onS/game-updates/releases/tag/game-10)** · 2026-12-24 UTC
+**[Game 18 · Launcher v17](https://github.com/SkorP1onS/game-updates/releases/tag/game-18)** · 2026-12-25 UTC
 
 [Скачать GameLauncher.exe](https://github.com/SkorP1onS/game-updates/releases/download/game/GameLauncher.exe)
 
@@ -14,6 +14,7 @@ Game client and launcher updates
 
 | Дата (UTC) | Игра | Лаунчер | Изменения |
 |---|---|---|---|
+| 2026-12-25 | [Game 18](https://github.com/SkorP1onS/game-updates/releases/tag/game-18) | v17 | Обновлён лаунчер до v17. Обновлено файлов — 98 (архивы ресурсов, игровые данные, исполняемые файлы). |
 | 2026-12-24 | [Game 10](https://github.com/SkorP1onS/game-updates/releases/tag/game-10) | v15 | Перевод R117 для заданий, предметов, магазинов и интерфейса. Исправлена загрузка подписанного списка серверов при обновлении и ремонте. |
 | 2026-12-24 | Game 9 | v14 | Русский перевод R117 и восстановление блоков из ZIP64. Для исправления загрузки списка серверов перейдите на Game 10 или новее. |
 | 2026-12-23 | Game 8 | v13 | Обновление клиента и лаунчера, проверка запуска игры из выбранной папки. |
