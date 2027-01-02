@@ -5,6 +5,10 @@
 
 **[Скачать GameLauncher.exe](https://github.com/SkorP1onS/game-updates/releases/download/game/GameLauncher.exe)** · Установка и обновление для Windows x64
 
+[Что изменилось в этой версии / Release notes](https://github.com/SkorP1onS/game-updates/releases/tag/game-32)
+
+**English · Windows x64** · [Download GameLauncher.exe](https://github.com/SkorP1onS/game-updates/releases/download/game/GameLauncher.exe). Run it in a writable folder. Choose English in Settings and apply the update. For an existing installation, keep the game folder and .tester-update. You can skip intermediate versions.
+
 [Установка](#install) · [Обновление](#update) · [Запуск](#play) · [Помощь](#help) · [История версий](#history) · [Служебные файлы](#storage)
 
 <a id="install"></a>
