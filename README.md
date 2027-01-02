@@ -1,11 +1,11 @@
 <!-- server-pw:releases -->
 # Server-PW RU x64
 
-**Стабильная версия · [Игра 32 · Лаунчер v28](https://github.com/SkorP1onS/game-updates/releases/tag/game-32)** · 2027-01-02 UTC
+**Стабильная версия · [Игра 32 · Лаунчер v29](https://github.com/SkorP1onS/game-updates/releases/tag/game-33)** · 2027-01-02 UTC
 
 **[Скачать GameLauncher.exe](https://github.com/SkorP1onS/game-updates/releases/download/game/GameLauncher.exe)** · Установка и обновление для Windows x64
 
-[Что изменилось в этой версии / Release notes](https://github.com/SkorP1onS/game-updates/releases/tag/game-32)
+[Что изменилось в этой версии / Release notes](https://github.com/SkorP1onS/game-updates/releases/tag/game-33)
 
 **English · Windows x64** · [Download GameLauncher.exe](https://github.com/SkorP1onS/game-updates/releases/download/game/GameLauncher.exe). Run it in a writable folder. Choose English in Settings and apply the update. For an existing installation, keep the game folder and .tester-update. You can skip intermediate versions.
 
@@ -58,6 +58,7 @@
 
 | Дата (UTC) | Игра | Лаунчер | Изменения |
 |---|---|---|---|
+| 2027-01-02 | [Игра 32](https://github.com/SkorP1onS/game-updates/releases/tag/game-33) | v29 | Закройте игру и нажмите «Обновить» в прежнем лаунчере. В архивах без общих ссылок лаунчер меняет только нужные блоки, даже если изменился размер файла. Лаунчер v29 экономит место при обновлении, восстанавливает прерванную установку и поддерживает общую папку курсоров в профиле RU x64. Сохраните папку игры и настройки. EN — Close the game and select Update in your existing launcher. Private game archives are patched in place even when their size changes. Launcher v29 reduces disk usage, recovers interrupted updates and supports the shared cursor folder in the RU x64 profile. Keep your game folder and settings. |
 | 2027-01-02 | [Игра 32](https://github.com/SkorP1onS/game-updates/releases/tag/game-32) | v28 | Обновлены значки предметов и умений, панели, курсоры, текстуры мира и эффекты. Клиент повторно использует данные из архивов и распределяет подготовку анимаций, текстур и эффектов между потоками. Масштаб интерфейса и размер текста можно менять отдельно. В редакторе окон доступны индивидуальные настройки. Магазин и Ярмарка сохраняют размер при переключении вкладок. В настройках лаунчера выберите русский или английский язык и примените обновление игры. Для установки откройте лаунчер и дождитесь завершения обновления. EN — Updated item and skill icons, panels, cursors, world textures and effects. The client reuses archive data and distributes animation, texture and effect preparation across threads. Adjust interface and text size independently or customize individual windows. Switching between Boutique and Events keeps the window size stable. Choose Russian or English in launcher settings and apply the game update. |
 | 2026-12-27 | [Игра 28](https://github.com/SkorP1onS/game-updates/releases/tag/game-28) | v26 | На экранах загрузки появилась золотая шкала с нефритовыми вставками. Бирюзовый поток заполняет её по мере загрузки. Подсветка остаётся в пределах заполненной части, а рамка сохраняет пропорции на разных экранах. |
 | 2026-12-27 | [Игра 27](https://github.com/SkorP1onS/game-updates/releases/tag/game-27) | v26 | В игре появились 24 новые иллюстрации для экранов загрузки. Обновлены эмблемы и название Server-PW в сообщениях при входе и в игре. Исправлена проекция теней в Пещере драгоценностей. Чтобы помочь с поиском причины сбоя, нажмите F8 в лаунчере и включите «Расширенную диагностику». По умолчанию она выключена. Настройка действует со следующего запуска, в том числе при прямом запуске игры. Отчёт остаётся на компьютере. |
